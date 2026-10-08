@@ -1,0 +1,29 @@
+=========================================
+Table 2. Simulation Setup
+=========================================
+Frequency, f (GHz)             : 2.3
+Bandwidth, bw (MHz)            : 20
+Transmit power (dBm)           : 30
+Distance coefficient, α        : 2.29
+Offset coefficient, β          : 28.6
+Frequency coefficient, γ       : 1.96
+Interference weightage         : 0.3
+Length weightage               : 0.7
+Simulation area (m)            : 3000 x 3000
+AG altitude (m)                : 0 - 100
+AG initial position            : (1500, -1500)
+Number of BS                   : 2
+EN distribution                : Randomized (25 ENs)
+
+=========================================
+Table 3. Q-Learning Parameters
+=========================================
+Learning rate                  : 0.5
+Discount factor                : 0.5
+Exploration strategy           : Epsilon-greedy
+Initial Epsilon                : 1.0
+Epsilon decay rate             : 0.995
+Minimum Epsilon                : 0.01
+Maximum training episode       : 2000
+Early stopping patience        : 200 with <0.001 stopping tolerance
+Q-Table initialization         : All zeros
