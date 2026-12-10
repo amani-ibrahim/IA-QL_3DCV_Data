@@ -1,0 +1,4 @@
+Method,Runtime (s),Path Length (m),Min SINR (dB),Mean SINR (dB),Std Dev SINR (dB),Average Channel Capacity (Mbps),Minimum Channel Capacity (Mbps)
+Grid-based,0.068,11400.0,-23.94,21.43,11.76,53.24,0.12
+Conventional Q-Learn,0.366,8680.24,-9.08,13.93,8.62,48.01,3.36
+Interference-Aware Q-Learn,175.021,9083.89,-5.0,23.17,9.37,52.78,7.93
